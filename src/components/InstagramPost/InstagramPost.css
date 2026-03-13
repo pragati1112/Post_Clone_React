@@ -1,0 +1,140 @@
+.insta-card {
+  background-color: #fff;
+  border-radius: 20px;
+  max-width: 400px;
+  margin: 20px auto;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.card-header {
+  display: flex;
+  align-items: center;
+  padding: 10px 15px;
+}
+
+.user-icon {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  margin-right: 10px;
+  border: 1px solid #efefef;
+}
+
+.user-name-top {
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.card-image {
+  width: 100%;
+}
+
+.main-img {
+  width: 100%;
+  display: block;
+}
+
+.card-footer {
+  padding: 10px 0;
+}
+
+.action-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 0 15px 10px;
+}
+
+.left-actions {
+  display: flex;
+  gap: 15px;
+}
+
+.action-item {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  cursor: pointer;
+}
+
+.icon {
+  width: 24px;
+  height: 24px;
+  color: #262626;
+  fill: none;
+  transition: transform 0.1s;
+}
+
+.icon:active {
+  transform: scale(0.9);
+}
+
+.icon.liked {
+  color: #ed4956;
+  fill: #ed4956;
+}
+
+.count-text {
+  font-size: 14px;
+  font-weight: 600;
+  color: #262626;
+}
+
+/* Comment Area (Toggled Section) */
+.comment-area {
+  display: flex;
+  flex-direction: column;
+}
+
+.comments-list {
+  max-height: 200px;
+  overflow-y: auto;
+  border-bottom: 1px solid #efefef;
+  padding-bottom: 5px;
+}
+
+.caption-section {
+  padding: 0 15px 8px;
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+.bold-user {
+  font-weight: 600;
+  margin-right: 5px;
+}
+
+.timestamp {
+  padding: 10px 15px;
+  font-size: 10px;
+  color: #8e8e8e;
+  text-transform: uppercase;
+}
+
+.comment-box {
+  display: flex;
+  padding: 12px 15px;
+}
+
+.input-field {
+  flex-grow: 1;
+  border: none;
+  font-size: 14px;
+  outline: none;
+}
+
+.post-btn {
+  background: none;
+  border: none;
+  color: #0095f6;
+  font-weight: 600;
+  font-size: 14px;
+  cursor: pointer;
+  padding: 0 0 0 10px;
+}
+
+.post-btn:disabled {
+  opacity: 0.3;
+  cursor: default;
+}
